@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagamento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pagamento</h1>
+    </header>
+    <main>
+        <section class="payment-form">
+            <h2>Informações de Pagamento</h2>
+            <form id="payment-form">
+                <label for="card-name">Nome no Cartão:</label>
+                <input type="text" id="card-name" name="card-name" required><br><br>
+
+                <label for="card-number">Número do Cartão:</label>
+                <input type="text" id="card-number" name="card-number" required><br><br>
+
+                <label for="card-expiry">Validade:</label>
+                <input type="text" id="card-expiry" name="card-expiry" placeholder="MM/AA" required><br><br>
+
+                <label for="card-cvv">CVV:</label>
+                <input type="text" id="card-cvv" name="card-cvv" required><br><br>
+
+                <label for="billing-address">Endereço de Cobrança:</label>
+                <input type="text" id="billing-address" name="billing-address" required><br><br>
+
+                <button type="submit">Pagar</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Streaming</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
